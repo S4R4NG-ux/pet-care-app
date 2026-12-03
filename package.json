@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "pet-care-management-root",
   "version": "1.0.0",
   "private": true,
@@ -19,4 +20,26 @@
   ],
   "author": "",
   "license": "MIT"
+=======
+  "name": "pet-care-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.16.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^6.2.0"
+  }
+>>>>>>> 50771e83221f6f0d3d963b86c73915caf4e618ae
 }
