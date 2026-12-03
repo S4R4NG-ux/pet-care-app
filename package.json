@@ -1,0 +1,22 @@
+{
+  "name": "pet-care-management-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pet Care Management System - Beginner-Friendly React & JSON Server Application",
+  "scripts": {
+    "start": "npm --prefix frontend start",
+    "dev": "npm --prefix frontend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "server": "npm --prefix backend run server",
+    "backend": "npm --prefix backend start",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend"
+  },
+  "keywords": [
+    "react",
+    "json-server",
+    "pet-care",
+    "veterinary"
+  ],
+  "author": "",
+  "license": "MIT"
+}

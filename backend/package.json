@@ -1,0 +1,16 @@
+{
+  "name": "pet-care-backend",
+  "version": "1.0.0",
+  "description": "JSON Server backend for Pet Care Management Web App",
+  "main": "db.json",
+  "scripts": {
+    "start": "json-server db.json --port 5000",
+    "server": "json-server db.json --port 5000 --watch"
+  },
+  "keywords": ["json-server", "pet-care", "mock-api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
